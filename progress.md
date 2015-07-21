@@ -5,8 +5,8 @@
 **Progress:**
 
 1. Load VTK file and convert it from Array to Bit to Char.
-2. Created wiki pages
-3. etc...
+2. Created wiki pages.
+
 
 **Problem:**
 
@@ -24,3 +24,17 @@ In order to facilitate the reading of information. I don't know if it's interest
 
 
 ### Tuesday July 21st, 2015
+
+
+**Progress:**
+
+1. Download a new version of Virtual Box.
+2. Download Ubuntu.
+3. Configure Ubuntu in order to work with this system.
+4. Download Git, Nodejs ...
+
+**Problems:**
+
+1. The version of Virtual box installed on my computer was too old.
+
+2. A problem with the virtualisation on my PC ( message on my computer : "this kernel requires an x86-64cpu"). In order to solve the problem I modified the configuration in the BIOS.
