@@ -38,3 +38,21 @@ In order to facilitate the reading of information. I don't know if it's interest
 1. The version of Virtual box installed on my computer was too old.
 
 2. A problem with the virtualisation on my PC ( message on my computer : "this kernel requires an x86-64cpu"). In order to solve the problem I modified the configuration in the BIOS.
+
+## Wednesday July 22st, 2015	
+
+**Progress:**
+
+1. recover the files on Github.
+2. testing files.
+3. ready to work with Ubuntu.
+
+**Problems:**
+
+1. The set of the data dosen't appear on the console. For example with the file polyEx.vtk there isn't : 
+
+# vtk DataFile Version 1.0
+Cube example
+ASCII
+
+It was a problem with the profile of the terminal. It was necessary to check "unlimited".
