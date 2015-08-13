@@ -73,9 +73,9 @@ I am following a tutorial (https://docs.djangoproject.com/en/1.8/intro/tutorial0
 
 
 **Problems:**
+
 1. with the server, I've tried to load the web page but it was impossible. the port is still used by an other activity. After that I've tried with an other port.
 
 2.I've started to work on the web page but when I have tried to go to the admin's page, it did not work.
-
 I have decided to start a new project on Django because I think that I have made some mistakes.
 
