@@ -59,7 +59,7 @@ It was a problem with the profile of the terminal. It was necessary to check "un
 
 
 
-## Wednesday August 14st && Thursday August 13st, 2015	
+## Wednesday August 12st && Thursday August 13st, 2015	
 
 **Progress:**
 
@@ -79,3 +79,26 @@ I am following a tutorial (https://docs.djangoproject.com/en/1.8/intro/tutorial0
 2. I've started to work on the web page but when I have tried to go to the admin's page, it did not work.
 I have decided to start a new project on Django because I think that I have made some mistakes.
 
+## Friday August 14st, 2015	
+
+**Progress:**
+
+1. Creating an admin user.
+2. Started the development server.
+3. Testing the Django admin index page.
+4. Explore and customize the admin form.
+5. Added related objects.
+
+It's the steps of the tutorial.
+
+
+**Problems:**
+
+1. When I try to customize the admin look I need to copy a file and to paste this file in a new repository.
+I think I have to do  :
+
+file : base_site.html
+repositories : from neuro/users/yann.mallegol/.local/lib/python2.7/site-packages/django/template/admin  to
+neuro/users/yann.mallegol/.local/lib/python2.7/site-packages/django/contrib/admin/templates/admin
+
+It's a little bit tricky and i do not arrive.
